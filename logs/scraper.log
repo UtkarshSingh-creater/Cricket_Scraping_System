@@ -1,0 +1,1774 @@
+2026-06-02 23:27:32,578 | INFO | ====== WebDriver manager ======
+2026-06-02 23:27:33,258 | INFO | Driver [C:\Users\Utkarsh Singh\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-02 23:27:33,879 | INFO | Opening CREX Schedule Page
+2026-06-02 23:27:39,085 | INFO | Saved Match: 125W
+2026-06-02 23:27:39,176 | INFO | Saved Match: 12D3
+2026-06-02 23:27:39,274 | INFO | Saved Match: 12FD
+2026-06-02 23:27:39,366 | INFO | Saved Match: 129F
+2026-06-02 23:27:39,450 | INFO | Saved Match: VSY
+2026-06-02 23:27:39,542 | INFO | Saved Match: ZUX
+2026-06-02 23:27:39,627 | INFO | Saved Match: 12GQ
+2026-06-02 23:27:39,717 | INFO | Saved Match: 12GR
+2026-06-02 23:27:39,817 | INFO | Saved Match: 12GS
+2026-06-02 23:27:39,909 | INFO | Saved Match: 12GT
+2026-06-02 23:27:39,995 | INFO | Saved Match: 12HP
+2026-06-02 23:27:40,080 | INFO | Saved Match: 12IS
+2026-06-02 23:27:40,167 | INFO | Saved Match: 12IF
+2026-06-02 23:27:40,256 | INFO | Saved Match: 125L
+2026-06-02 23:27:40,348 | INFO | Saved Match: 12GU
+2026-06-02 23:27:40,432 | INFO | Saved Match: 12GV
+2026-06-02 23:27:40,518 | INFO | Saved Match: 12GW
+2026-06-02 23:27:40,604 | INFO | Saved Match: 12GX
+2026-06-02 23:27:40,691 | INFO | Saved Match: 12HQ
+2026-06-02 23:27:40,779 | INFO | Saved Match: 12IT
+2026-06-02 23:27:40,828 | INFO | Total Matches Saved: 20
+2026-06-02 23:27:43,061 | INFO | Match List Scraper Finished Successfully
+2026-06-02 23:27:44,418 | INFO | ====== WebDriver manager ======
+2026-06-02 23:27:44,979 | INFO | Driver [C:\Users\Utkarsh Singh\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-02 23:27:46,769 | INFO | Processing: https://crex.com/cricket-live-score/aus-vs-pak-2nd-odi-australia-tour-of-pakistan-2026-match-updates-11YY
+2026-06-02 23:27:52,007 | INFO | Match Info Tab Clicked
+2026-06-02 23:27:57,172 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:27:57,172 | INFO | Processing: https://crex.com/cricket-live-score/ban-w-vs-sco-w-4th-match-scotland-womens-t20i-tri-series-2026-match-updates-11EY
+2026-06-02 23:28:02,522 | INFO | Match Info Tab Clicked
+2026-06-02 23:28:07,786 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:28:07,786 | INFO | Processing: https://crex.com/cricket-live-score/moz-vs-swz-2nd-match-tri-series-in-eswatini-2026-match-updates-12J9
+2026-06-02 23:28:12,994 | WARNING | Match Info Tab Not Found
+2026-06-02 23:28:18,117 | INFO | Match Info Saved | Matched=1 Modified=0
+2026-06-02 23:28:18,117 | INFO | Processing: https://crex.com/cricket-live-score/aa-vs-smf-4th-match-mumbai-t20-league-2026-match-updates-125W
+2026-06-02 23:28:23,333 | INFO | Match Info Tab Clicked
+2026-06-02 23:28:28,623 | INFO | Match Info Saved | Matched=1 Modified=0
+2026-06-02 23:28:28,624 | INFO | Processing: https://crex.com/cricket-live-score/aps-vs-pp-4th-match-baroda-premier-league-2026-match-updates-12D3
+2026-06-02 23:28:34,385 | INFO | Match Info Tab Clicked
+2026-06-02 23:28:39,537 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:28:39,538 | INFO | Processing: https://crex.com/cricket-live-score/bhr-vs-ort-3rd-match-vidarbha-premier-league-2026-match-updates-12FD
+2026-06-02 23:28:44,495 | INFO | Match Info Tab Clicked
+2026-06-02 23:28:49,805 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:28:49,805 | INFO | Processing: https://crex.com/cricket-live-score/ll-vs-nww-1st-match-ireland-inter-provincial-twenty20-trophy-2026-match-updates-129F
+2026-06-02 23:28:54,160 | INFO | Match Info Tab Clicked
+2026-06-02 23:28:59,975 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:28:59,975 | INFO | Processing: https://crex.com/cricket-live-score/eng-w-vs-ind-w-3rd-t20-india-women-tour-of-england-2026-match-updates-VSY
+2026-06-02 23:29:07,072 | INFO | Match Info Tab Clicked
+2026-06-02 23:29:12,234 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:29:12,235 | INFO | Processing: https://crex.com/cricket-live-score/ham-vs-sus-35th-match-t20-blast-2026-match-updates-ZUX
+2026-06-02 23:29:16,915 | INFO | Match Info Tab Clicked
+2026-06-02 23:29:22,108 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:29:22,109 | INFO | Processing: https://crex.com/cricket-live-score/brn-w-vs-mya-w-1st-match-asian-womens-t20i-premier-cup-2026-match-updates-12GQ
+2026-06-02 23:29:27,497 | INFO | Match Info Tab Clicked
+2026-06-02 23:29:32,678 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:29:32,680 | INFO | Processing: https://crex.com/cricket-live-score/chn-w-vs-oma-w-2nd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GR
+2026-06-02 23:29:38,701 | INFO | Match Info Tab Clicked
+2026-06-02 23:29:43,846 | INFO | Match Info Saved | Matched=1 Modified=0
+2026-06-02 23:29:43,846 | INFO | Processing: https://crex.com/cricket-live-score/ina-w-vs-sin-w-3rd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GS
+2026-06-02 23:29:50,183 | INFO | Match Info Tab Clicked
+2026-06-02 23:29:55,359 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:29:55,359 | INFO | Processing: https://crex.com/cricket-live-score/bhu-w-vs-hk-w-4th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GT
+2026-06-02 23:30:01,040 | INFO | Match Info Tab Clicked
+2026-06-02 23:30:06,198 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:30:06,199 | INFO | Processing: https://crex.com/cricket-live-score/brn-vs-oma-5th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HP
+2026-06-02 23:30:11,617 | INFO | Match Info Tab Clicked
+2026-06-02 23:30:16,778 | INFO | Match Info Saved | Matched=1 Modified=0
+2026-06-02 23:30:16,778 | INFO | Processing: https://crex.com/cricket-live-score/cb-w-vs-kd-w-1st-match-womens-jharkhand-t20-league-2026-match-updates-12IS
+2026-06-02 23:30:21,623 | INFO | Match Info Tab Clicked
+2026-06-02 23:30:27,077 | INFO | Match Info Saved | Matched=1 Modified=0
+2026-06-02 23:30:27,077 | INFO | Processing: https://crex.com/cricket-live-score/bs-vs-rt-48th-match-dhaka-premier-division-cricket-league-2026-match-updates-12IF
+2026-06-02 23:30:32,260 | INFO | Match Info Tab Clicked
+2026-06-02 23:30:37,428 | INFO | Match Info Saved | Matched=1 Modified=0
+2026-06-02 23:30:37,429 | INFO | Processing: https://crex.com/cricket-live-score/atm-w-vs-smf-w-2nd-match-womens-mumbai-t20-league-2026-match-updates-125L
+2026-06-02 23:30:42,323 | INFO | Match Info Tab Clicked
+2026-06-02 23:30:47,467 | INFO | Match Info Saved | Matched=1 Modified=1
+2026-06-02 23:30:47,468 | INFO | Processing: https://crex.com/cricket-live-score/kuw-w-vs-mas-w-5th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GU
+2026-06-02 23:30:52,662 | INFO | Match Info Tab Clicked
+2026-06-02 23:30:57,667 | ERROR | Error processing https://crex.com/cricket-live-score/kuw-w-vs-mas-w-5th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GU: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=148.0.7778.216); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738d8a92]
+	chromedriver!(No symbol) [0x7ff7738fee6c]
+	chromedriver!(No symbol) [0x7ff7739771b0]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:30:57,668 | INFO | Processing: https://crex.com/cricket-live-score/sau-w-vs-uae-w-6th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GV
+2026-06-02 23:30:57,765 | ERROR | Error processing https://crex.com/cricket-live-score/sau-w-vs-uae-w-6th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GV: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:30:57,765 | INFO | Processing: https://crex.com/cricket-live-score/mgl-w-vs-tha-w-7th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GW
+2026-06-02 23:30:57,766 | ERROR | Error processing https://crex.com/cricket-live-score/mgl-w-vs-tha-w-7th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GW: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:30:57,766 | INFO | Processing: https://crex.com/cricket-live-score/les-vs-moz-2nd-match-tri-series-in-eswatini-2026-match-updates-12JB
+2026-06-02 23:30:57,767 | ERROR | Error processing https://crex.com/cricket-live-score/les-vs-moz-2nd-match-tri-series-in-eswatini-2026-match-updates-12JB: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:30:57,767 | INFO | Processing: https://crex.com/cricket-live-score/nep-w-vs-qat-w-8th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GX
+2026-06-02 23:30:57,768 | ERROR | Error processing https://crex.com/cricket-live-score/nep-w-vs-qat-w-8th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GX: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:30:57,768 | INFO | Processing: https://crex.com/cricket-live-score/hk-vs-sin-6th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HQ
+2026-06-02 23:30:57,768 | ERROR | Error processing https://crex.com/cricket-live-score/hk-vs-sin-6th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HQ: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:30:57,768 | INFO | Processing: https://crex.com/cricket-live-score/pw-w-vs-sc-w-2nd-match-womens-jharkhand-t20-league-2026-match-updates-12IT
+2026-06-02 23:30:57,769 | ERROR | Error processing https://crex.com/cricket-live-score/pw-w-vs-sc-w-2nd-match-womens-jharkhand-t20-league-2026-match-updates-12IT: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:30:59,817 | INFO | Match Info Scraper Finished Successfully
+2026-06-02 23:31:01,234 | INFO | ====== WebDriver manager ======
+2026-06-02 23:31:01,862 | INFO | Driver [C:\Users\Utkarsh Singh\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-02 23:31:04,012 | INFO | Processing: https://crex.com/cricket-live-score/aus-vs-pak-2nd-odi-australia-tour-of-pakistan-2026-match-updates-11YY
+2026-06-02 23:31:09,197 | INFO | Match Info Tab Clicked
+2026-06-02 23:31:14,352 | INFO | Squad Data Saved | Matched=1 Modified=1
+2026-06-02 23:31:14,353 | INFO | Processing: https://crex.com/cricket-live-score/ban-w-vs-sco-w-4th-match-scotland-womens-t20i-tri-series-2026-match-updates-11EY
+2026-06-02 23:31:19,569 | WARNING | Match Info Tab Not Found
+2026-06-02 23:31:24,572 | ERROR | Error processing https://crex.com/cricket-live-score/ban-w-vs-sco-w-4th-match-scotland-womens-t20i-tri-series-2026-match-updates-11EY: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,572 | INFO | Processing: https://crex.com/cricket-live-score/moz-vs-swz-2nd-match-tri-series-in-eswatini-2026-match-updates-12J9
+2026-06-02 23:31:24,574 | ERROR | Error processing https://crex.com/cricket-live-score/moz-vs-swz-2nd-match-tri-series-in-eswatini-2026-match-updates-12J9: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,574 | INFO | Processing: https://crex.com/cricket-live-score/aa-vs-smf-4th-match-mumbai-t20-league-2026-match-updates-125W
+2026-06-02 23:31:24,576 | ERROR | Error processing https://crex.com/cricket-live-score/aa-vs-smf-4th-match-mumbai-t20-league-2026-match-updates-125W: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,577 | INFO | Processing: https://crex.com/cricket-live-score/aps-vs-pp-4th-match-baroda-premier-league-2026-match-updates-12D3
+2026-06-02 23:31:24,578 | ERROR | Error processing https://crex.com/cricket-live-score/aps-vs-pp-4th-match-baroda-premier-league-2026-match-updates-12D3: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,578 | INFO | Processing: https://crex.com/cricket-live-score/bhr-vs-ort-3rd-match-vidarbha-premier-league-2026-match-updates-12FD
+2026-06-02 23:31:24,579 | ERROR | Error processing https://crex.com/cricket-live-score/bhr-vs-ort-3rd-match-vidarbha-premier-league-2026-match-updates-12FD: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,579 | INFO | Processing: https://crex.com/cricket-live-score/ll-vs-nww-1st-match-ireland-inter-provincial-twenty20-trophy-2026-match-updates-129F
+2026-06-02 23:31:24,580 | ERROR | Error processing https://crex.com/cricket-live-score/ll-vs-nww-1st-match-ireland-inter-provincial-twenty20-trophy-2026-match-updates-129F: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,580 | INFO | Processing: https://crex.com/cricket-live-score/eng-w-vs-ind-w-3rd-t20-india-women-tour-of-england-2026-match-updates-VSY
+2026-06-02 23:31:24,581 | ERROR | Error processing https://crex.com/cricket-live-score/eng-w-vs-ind-w-3rd-t20-india-women-tour-of-england-2026-match-updates-VSY: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,581 | INFO | Processing: https://crex.com/cricket-live-score/ham-vs-sus-35th-match-t20-blast-2026-match-updates-ZUX
+2026-06-02 23:31:24,582 | ERROR | Error processing https://crex.com/cricket-live-score/ham-vs-sus-35th-match-t20-blast-2026-match-updates-ZUX: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,582 | INFO | Processing: https://crex.com/cricket-live-score/brn-w-vs-mya-w-1st-match-asian-womens-t20i-premier-cup-2026-match-updates-12GQ
+2026-06-02 23:31:24,583 | ERROR | Error processing https://crex.com/cricket-live-score/brn-w-vs-mya-w-1st-match-asian-womens-t20i-premier-cup-2026-match-updates-12GQ: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,583 | INFO | Processing: https://crex.com/cricket-live-score/chn-w-vs-oma-w-2nd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GR
+2026-06-02 23:31:24,584 | ERROR | Error processing https://crex.com/cricket-live-score/chn-w-vs-oma-w-2nd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GR: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,584 | INFO | Processing: https://crex.com/cricket-live-score/ina-w-vs-sin-w-3rd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GS
+2026-06-02 23:31:24,584 | ERROR | Error processing https://crex.com/cricket-live-score/ina-w-vs-sin-w-3rd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GS: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,585 | INFO | Processing: https://crex.com/cricket-live-score/bhu-w-vs-hk-w-4th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GT
+2026-06-02 23:31:24,586 | ERROR | Error processing https://crex.com/cricket-live-score/bhu-w-vs-hk-w-4th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GT: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,586 | INFO | Processing: https://crex.com/cricket-live-score/brn-vs-oma-5th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HP
+2026-06-02 23:31:24,587 | ERROR | Error processing https://crex.com/cricket-live-score/brn-vs-oma-5th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HP: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,587 | INFO | Processing: https://crex.com/cricket-live-score/cb-w-vs-kd-w-1st-match-womens-jharkhand-t20-league-2026-match-updates-12IS
+2026-06-02 23:31:24,588 | ERROR | Error processing https://crex.com/cricket-live-score/cb-w-vs-kd-w-1st-match-womens-jharkhand-t20-league-2026-match-updates-12IS: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,588 | INFO | Processing: https://crex.com/cricket-live-score/bs-vs-rt-48th-match-dhaka-premier-division-cricket-league-2026-match-updates-12IF
+2026-06-02 23:31:24,588 | ERROR | Error processing https://crex.com/cricket-live-score/bs-vs-rt-48th-match-dhaka-premier-division-cricket-league-2026-match-updates-12IF: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,589 | INFO | Processing: https://crex.com/cricket-live-score/atm-w-vs-smf-w-2nd-match-womens-mumbai-t20-league-2026-match-updates-125L
+2026-06-02 23:31:24,589 | ERROR | Error processing https://crex.com/cricket-live-score/atm-w-vs-smf-w-2nd-match-womens-mumbai-t20-league-2026-match-updates-125L: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,589 | INFO | Processing: https://crex.com/cricket-live-score/kuw-w-vs-mas-w-5th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GU
+2026-06-02 23:31:24,590 | ERROR | Error processing https://crex.com/cricket-live-score/kuw-w-vs-mas-w-5th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GU: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,590 | INFO | Processing: https://crex.com/cricket-live-score/sau-w-vs-uae-w-6th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GV
+2026-06-02 23:31:24,591 | ERROR | Error processing https://crex.com/cricket-live-score/sau-w-vs-uae-w-6th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GV: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,591 | INFO | Processing: https://crex.com/cricket-live-score/mgl-w-vs-tha-w-7th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GW
+2026-06-02 23:31:24,591 | ERROR | Error processing https://crex.com/cricket-live-score/mgl-w-vs-tha-w-7th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GW: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,591 | INFO | Processing: https://crex.com/cricket-live-score/les-vs-moz-2nd-match-tri-series-in-eswatini-2026-match-updates-12JB
+2026-06-02 23:31:24,592 | ERROR | Error processing https://crex.com/cricket-live-score/les-vs-moz-2nd-match-tri-series-in-eswatini-2026-match-updates-12JB: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,592 | INFO | Processing: https://crex.com/cricket-live-score/nep-w-vs-qat-w-8th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GX
+2026-06-02 23:31:24,593 | ERROR | Error processing https://crex.com/cricket-live-score/nep-w-vs-qat-w-8th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GX: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,595 | INFO | Processing: https://crex.com/cricket-live-score/hk-vs-sin-6th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HQ
+2026-06-02 23:31:24,596 | ERROR | Error processing https://crex.com/cricket-live-score/hk-vs-sin-6th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HQ: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:24,596 | INFO | Processing: https://crex.com/cricket-live-score/pw-w-vs-sc-w-2nd-match-womens-jharkhand-t20-league-2026-match-updates-12IT
+2026-06-02 23:31:24,597 | ERROR | Error processing https://crex.com/cricket-live-score/pw-w-vs-sc-w-2nd-match-womens-jharkhand-t20-league-2026-match-updates-12IT: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:26,686 | INFO | Squads Scraper Finished Successfully
+2026-06-02 23:31:27,856 | INFO | ====== WebDriver manager ======
+2026-06-02 23:31:28,445 | INFO | Driver [C:\Users\Utkarsh Singh\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-02 23:31:29,951 | INFO | Processing: https://crex.com/cricket-live-score/aus-vs-pak-2nd-odi-australia-tour-of-pakistan-2026-match-updates-11YY
+2026-06-02 23:31:34,266 | INFO | Live Data Saved | Matched=1 Modified=1
+2026-06-02 23:31:34,266 | INFO | Processing: https://crex.com/cricket-live-score/ban-w-vs-sco-w-4th-match-scotland-womens-t20i-tri-series-2026-match-updates-11EY
+2026-06-02 23:31:38,370 | INFO | Live Data Saved | Matched=1 Modified=0
+2026-06-02 23:31:38,370 | INFO | Processing: https://crex.com/cricket-live-score/moz-vs-swz-2nd-match-tri-series-in-eswatini-2026-match-updates-12J9
+2026-06-02 23:31:42,793 | INFO | Live Data Saved | Matched=1 Modified=0
+2026-06-02 23:31:42,793 | INFO | Processing: https://crex.com/cricket-live-score/aa-vs-smf-4th-match-mumbai-t20-league-2026-match-updates-125W
+2026-06-02 23:31:46,944 | INFO | Live Data Saved | Matched=1 Modified=0
+2026-06-02 23:31:46,945 | INFO | Processing: https://crex.com/cricket-live-score/aps-vs-pp-4th-match-baroda-premier-league-2026-match-updates-12D3
+2026-06-02 23:31:51,333 | ERROR | Error processing https://crex.com/cricket-live-score/aps-vs-pp-4th-match-baroda-premier-league-2026-match-updates-12D3: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,333 | INFO | Processing: https://crex.com/cricket-live-score/bhr-vs-ort-3rd-match-vidarbha-premier-league-2026-match-updates-12FD
+2026-06-02 23:31:51,335 | ERROR | Error processing https://crex.com/cricket-live-score/bhr-vs-ort-3rd-match-vidarbha-premier-league-2026-match-updates-12FD: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,335 | INFO | Processing: https://crex.com/cricket-live-score/ll-vs-nww-1st-match-ireland-inter-provincial-twenty20-trophy-2026-match-updates-129F
+2026-06-02 23:31:51,336 | ERROR | Error processing https://crex.com/cricket-live-score/ll-vs-nww-1st-match-ireland-inter-provincial-twenty20-trophy-2026-match-updates-129F: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,336 | INFO | Processing: https://crex.com/cricket-live-score/eng-w-vs-ind-w-3rd-t20-india-women-tour-of-england-2026-match-updates-VSY
+2026-06-02 23:31:51,337 | ERROR | Error processing https://crex.com/cricket-live-score/eng-w-vs-ind-w-3rd-t20-india-women-tour-of-england-2026-match-updates-VSY: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,337 | INFO | Processing: https://crex.com/cricket-live-score/ham-vs-sus-35th-match-t20-blast-2026-match-updates-ZUX
+2026-06-02 23:31:51,338 | ERROR | Error processing https://crex.com/cricket-live-score/ham-vs-sus-35th-match-t20-blast-2026-match-updates-ZUX: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,338 | INFO | Processing: https://crex.com/cricket-live-score/brn-w-vs-mya-w-1st-match-asian-womens-t20i-premier-cup-2026-match-updates-12GQ
+2026-06-02 23:31:51,339 | ERROR | Error processing https://crex.com/cricket-live-score/brn-w-vs-mya-w-1st-match-asian-womens-t20i-premier-cup-2026-match-updates-12GQ: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,339 | INFO | Processing: https://crex.com/cricket-live-score/chn-w-vs-oma-w-2nd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GR
+2026-06-02 23:31:51,340 | ERROR | Error processing https://crex.com/cricket-live-score/chn-w-vs-oma-w-2nd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GR: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,340 | INFO | Processing: https://crex.com/cricket-live-score/ina-w-vs-sin-w-3rd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GS
+2026-06-02 23:31:51,341 | ERROR | Error processing https://crex.com/cricket-live-score/ina-w-vs-sin-w-3rd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GS: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,341 | INFO | Processing: https://crex.com/cricket-live-score/bhu-w-vs-hk-w-4th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GT
+2026-06-02 23:31:51,342 | ERROR | Error processing https://crex.com/cricket-live-score/bhu-w-vs-hk-w-4th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GT: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,342 | INFO | Processing: https://crex.com/cricket-live-score/brn-vs-oma-5th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HP
+2026-06-02 23:31:51,344 | ERROR | Error processing https://crex.com/cricket-live-score/brn-vs-oma-5th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HP: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,344 | INFO | Processing: https://crex.com/cricket-live-score/cb-w-vs-kd-w-1st-match-womens-jharkhand-t20-league-2026-match-updates-12IS
+2026-06-02 23:31:51,346 | ERROR | Error processing https://crex.com/cricket-live-score/cb-w-vs-kd-w-1st-match-womens-jharkhand-t20-league-2026-match-updates-12IS: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,346 | INFO | Processing: https://crex.com/cricket-live-score/bs-vs-rt-48th-match-dhaka-premier-division-cricket-league-2026-match-updates-12IF
+2026-06-02 23:31:51,347 | ERROR | Error processing https://crex.com/cricket-live-score/bs-vs-rt-48th-match-dhaka-premier-division-cricket-league-2026-match-updates-12IF: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,347 | INFO | Processing: https://crex.com/cricket-live-score/atm-w-vs-smf-w-2nd-match-womens-mumbai-t20-league-2026-match-updates-125L
+2026-06-02 23:31:51,348 | ERROR | Error processing https://crex.com/cricket-live-score/atm-w-vs-smf-w-2nd-match-womens-mumbai-t20-league-2026-match-updates-125L: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,348 | INFO | Processing: https://crex.com/cricket-live-score/kuw-w-vs-mas-w-5th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GU
+2026-06-02 23:31:51,349 | ERROR | Error processing https://crex.com/cricket-live-score/kuw-w-vs-mas-w-5th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GU: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,349 | INFO | Processing: https://crex.com/cricket-live-score/sau-w-vs-uae-w-6th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GV
+2026-06-02 23:31:51,350 | ERROR | Error processing https://crex.com/cricket-live-score/sau-w-vs-uae-w-6th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GV: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,350 | INFO | Processing: https://crex.com/cricket-live-score/mgl-w-vs-tha-w-7th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GW
+2026-06-02 23:31:51,351 | ERROR | Error processing https://crex.com/cricket-live-score/mgl-w-vs-tha-w-7th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GW: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,351 | INFO | Processing: https://crex.com/cricket-live-score/les-vs-moz-2nd-match-tri-series-in-eswatini-2026-match-updates-12JB
+2026-06-02 23:31:51,352 | ERROR | Error processing https://crex.com/cricket-live-score/les-vs-moz-2nd-match-tri-series-in-eswatini-2026-match-updates-12JB: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,352 | INFO | Processing: https://crex.com/cricket-live-score/nep-w-vs-qat-w-8th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GX
+2026-06-02 23:31:51,353 | ERROR | Error processing https://crex.com/cricket-live-score/nep-w-vs-qat-w-8th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GX: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,353 | INFO | Processing: https://crex.com/cricket-live-score/hk-vs-sin-6th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HQ
+2026-06-02 23:31:51,354 | ERROR | Error processing https://crex.com/cricket-live-score/hk-vs-sin-6th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HQ: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:51,354 | INFO | Processing: https://crex.com/cricket-live-score/pw-w-vs-sc-w-2nd-match-womens-jharkhand-t20-league-2026-match-updates-12IT
+2026-06-02 23:31:51,355 | ERROR | Error processing https://crex.com/cricket-live-score/pw-w-vs-sc-w-2nd-match-womens-jharkhand-t20-league-2026-match-updates-12IT: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.216)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738c40f2]
+	chromedriver!(No symbol) [0x7ff773976f56]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:31:53,437 | INFO | Live Scraper Finished Successfully
+2026-06-02 23:31:54,805 | INFO | ====== WebDriver manager ======
+2026-06-02 23:31:55,409 | INFO | Driver [C:\Users\Utkarsh Singh\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-06-02 23:31:56,765 | INFO | Processing: https://crex.com/cricket-live-score/aus-vs-pak-2nd-odi-australia-tour-of-pakistan-2026-match-updates-11YY
+2026-06-02 23:32:02,165 | INFO | Scorecard Tab Clicked
+2026-06-02 23:32:07,323 | INFO | Scorecard Saved | Matched=1 Modified=1
+2026-06-02 23:32:07,324 | INFO | Processing: https://crex.com/cricket-live-score/ban-w-vs-sco-w-4th-match-scotland-womens-t20i-tri-series-2026-match-updates-11EY
+2026-06-02 23:32:11,186 | ERROR | Error processing https://crex.com/cricket-live-score/ban-w-vs-sco-w-4th-match-scotland-womens-t20i-tri-series-2026-match-updates-11EY: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=148.0.7778.216); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed5ad]
+	chromedriver!(No symbol) [0x7ff7738d8a92]
+	chromedriver!(No symbol) [0x7ff7738fee6c]
+	chromedriver!(No symbol) [0x7ff7739771b0]
+	chromedriver!(No symbol) [0x7ff773994172]
+	chromedriver!(No symbol) [0x7ff773939df8]
+	chromedriver!(No symbol) [0x7ff77393ace3]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!GetHandleVerifier [0x7ff773b91bc4+1e674]
+	chromedriver!GetHandleVerifier [0x7ff773b91d54+1e804]
+	chromedriver!GetHandleVerifier [0x7ff773b760e7+2b97]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,187 | INFO | Processing: https://crex.com/cricket-live-score/moz-vs-swz-2nd-match-tri-series-in-eswatini-2026-match-updates-12J9
+2026-06-02 23:32:11,248 | ERROR | Error processing https://crex.com/cricket-live-score/moz-vs-swz-2nd-match-tri-series-in-eswatini-2026-match-updates-12J9: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,248 | INFO | Processing: https://crex.com/cricket-live-score/aa-vs-smf-4th-match-mumbai-t20-league-2026-match-updates-125W
+2026-06-02 23:32:11,249 | ERROR | Error processing https://crex.com/cricket-live-score/aa-vs-smf-4th-match-mumbai-t20-league-2026-match-updates-125W: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,249 | INFO | Processing: https://crex.com/cricket-live-score/aps-vs-pp-4th-match-baroda-premier-league-2026-match-updates-12D3
+2026-06-02 23:32:11,250 | ERROR | Error processing https://crex.com/cricket-live-score/aps-vs-pp-4th-match-baroda-premier-league-2026-match-updates-12D3: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,250 | INFO | Processing: https://crex.com/cricket-live-score/bhr-vs-ort-3rd-match-vidarbha-premier-league-2026-match-updates-12FD
+2026-06-02 23:32:11,251 | ERROR | Error processing https://crex.com/cricket-live-score/bhr-vs-ort-3rd-match-vidarbha-premier-league-2026-match-updates-12FD: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,251 | INFO | Processing: https://crex.com/cricket-live-score/ll-vs-nww-1st-match-ireland-inter-provincial-twenty20-trophy-2026-match-updates-129F
+2026-06-02 23:32:11,252 | ERROR | Error processing https://crex.com/cricket-live-score/ll-vs-nww-1st-match-ireland-inter-provincial-twenty20-trophy-2026-match-updates-129F: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,252 | INFO | Processing: https://crex.com/cricket-live-score/eng-w-vs-ind-w-3rd-t20-india-women-tour-of-england-2026-match-updates-VSY
+2026-06-02 23:32:11,253 | ERROR | Error processing https://crex.com/cricket-live-score/eng-w-vs-ind-w-3rd-t20-india-women-tour-of-england-2026-match-updates-VSY: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,253 | INFO | Processing: https://crex.com/cricket-live-score/ham-vs-sus-35th-match-t20-blast-2026-match-updates-ZUX
+2026-06-02 23:32:11,254 | ERROR | Error processing https://crex.com/cricket-live-score/ham-vs-sus-35th-match-t20-blast-2026-match-updates-ZUX: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,254 | INFO | Processing: https://crex.com/cricket-live-score/brn-w-vs-mya-w-1st-match-asian-womens-t20i-premier-cup-2026-match-updates-12GQ
+2026-06-02 23:32:11,255 | ERROR | Error processing https://crex.com/cricket-live-score/brn-w-vs-mya-w-1st-match-asian-womens-t20i-premier-cup-2026-match-updates-12GQ: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,255 | INFO | Processing: https://crex.com/cricket-live-score/chn-w-vs-oma-w-2nd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GR
+2026-06-02 23:32:11,256 | ERROR | Error processing https://crex.com/cricket-live-score/chn-w-vs-oma-w-2nd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GR: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,256 | INFO | Processing: https://crex.com/cricket-live-score/ina-w-vs-sin-w-3rd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GS
+2026-06-02 23:32:11,257 | ERROR | Error processing https://crex.com/cricket-live-score/ina-w-vs-sin-w-3rd-match-asian-womens-t20i-premier-cup-2026-match-updates-12GS: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,257 | INFO | Processing: https://crex.com/cricket-live-score/bhu-w-vs-hk-w-4th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GT
+2026-06-02 23:32:11,257 | ERROR | Error processing https://crex.com/cricket-live-score/bhu-w-vs-hk-w-4th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GT: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,257 | INFO | Processing: https://crex.com/cricket-live-score/brn-vs-oma-5th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HP
+2026-06-02 23:32:11,258 | ERROR | Error processing https://crex.com/cricket-live-score/brn-vs-oma-5th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HP: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,258 | INFO | Processing: https://crex.com/cricket-live-score/cb-w-vs-kd-w-1st-match-womens-jharkhand-t20-league-2026-match-updates-12IS
+2026-06-02 23:32:11,259 | ERROR | Error processing https://crex.com/cricket-live-score/cb-w-vs-kd-w-1st-match-womens-jharkhand-t20-league-2026-match-updates-12IS: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,259 | INFO | Processing: https://crex.com/cricket-live-score/bs-vs-rt-48th-match-dhaka-premier-division-cricket-league-2026-match-updates-12IF
+2026-06-02 23:32:11,260 | ERROR | Error processing https://crex.com/cricket-live-score/bs-vs-rt-48th-match-dhaka-premier-division-cricket-league-2026-match-updates-12IF: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,260 | INFO | Processing: https://crex.com/cricket-live-score/atm-w-vs-smf-w-2nd-match-womens-mumbai-t20-league-2026-match-updates-125L
+2026-06-02 23:32:11,262 | ERROR | Error processing https://crex.com/cricket-live-score/atm-w-vs-smf-w-2nd-match-womens-mumbai-t20-league-2026-match-updates-125L: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,262 | INFO | Processing: https://crex.com/cricket-live-score/kuw-w-vs-mas-w-5th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GU
+2026-06-02 23:32:11,263 | ERROR | Error processing https://crex.com/cricket-live-score/kuw-w-vs-mas-w-5th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GU: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,263 | INFO | Processing: https://crex.com/cricket-live-score/sau-w-vs-uae-w-6th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GV
+2026-06-02 23:32:11,264 | ERROR | Error processing https://crex.com/cricket-live-score/sau-w-vs-uae-w-6th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GV: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,264 | INFO | Processing: https://crex.com/cricket-live-score/mgl-w-vs-tha-w-7th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GW
+2026-06-02 23:32:11,265 | ERROR | Error processing https://crex.com/cricket-live-score/mgl-w-vs-tha-w-7th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GW: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,265 | INFO | Processing: https://crex.com/cricket-live-score/les-vs-moz-2nd-match-tri-series-in-eswatini-2026-match-updates-12JB
+2026-06-02 23:32:11,266 | ERROR | Error processing https://crex.com/cricket-live-score/les-vs-moz-2nd-match-tri-series-in-eswatini-2026-match-updates-12JB: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,266 | INFO | Processing: https://crex.com/cricket-live-score/nep-w-vs-qat-w-8th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GX
+2026-06-02 23:32:11,267 | ERROR | Error processing https://crex.com/cricket-live-score/nep-w-vs-qat-w-8th-match-asian-womens-t20i-premier-cup-2026-match-updates-12GX: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,267 | INFO | Processing: https://crex.com/cricket-live-score/hk-vs-sin-6th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HQ
+2026-06-02 23:32:11,268 | ERROR | Error processing https://crex.com/cricket-live-score/hk-vs-sin-6th-match-asian-games-mens-t20i-qualifier-2026-match-updates-12HQ: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:11,269 | INFO | Processing: https://crex.com/cricket-live-score/pw-w-vs-sc-w-2nd-match-womens-jharkhand-t20-league-2026-match-updates-12IT
+2026-06-02 23:32:11,269 | ERROR | Error processing https://crex.com/cricket-live-score/pw-w-vs-sc-w-2nd-match-womens-jharkhand-t20-league-2026-match-updates-12IT: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff773b87de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff773b87e50+14900]
+	chromedriver!(No symbol) [0x7ff7738ed396]
+	chromedriver!(No symbol) [0x7ff773938e76]
+	chromedriver!(No symbol) [0x7ff77396ff62]
+	chromedriver!(No symbol) [0x7ff773969d7f]
+	chromedriver!(No symbol) [0x7ff773969543]
+	chromedriver!(No symbol) [0x7ff7738b6325]
+	chromedriver!GetHandleVerifier [0x7ff773e9cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff773e97375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff773ebbc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff773ba6045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff773baecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7738b50bc]
+	chromedriver!GetHandleVerifier [0x7ff774000b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff9abf0e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9ac94427c+2c]
+
+2026-06-02 23:32:13,331 | INFO | Scorecard Scraper Finished Successfully
