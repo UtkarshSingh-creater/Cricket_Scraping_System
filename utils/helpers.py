@@ -2,7 +2,7 @@ import time
 from selenium.webdriver.common.by import By
 
 
-def wait_for_page(driver, seconds=5):
+def wait_for_page(driver, seconds=1):
     time.sleep(seconds)
 
 

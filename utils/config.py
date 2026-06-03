@@ -7,7 +7,7 @@ BASE_URL="https://crex.com/schedule"
 
 MONGO_URI=os.getenv("MONGO_URI")
 
-PAGE_LOAD_WAIT=3
+PAGE_LOAD_WAIT=1
 
 MATCH_INFO_TAB="match info"
 SCORECARD_TAB="scorecard"
